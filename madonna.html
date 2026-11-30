@@ -1,0 +1,166 @@
+<!-- Unit 3 Project
+Requirements
+[done] Two External Links
+[done] Table (minimum 2 Columns by 3 Rows)
+[done] Three CSS Rules
+[done] Three Images
+
+Select ONE Additional Feature to Add  
+[ no ] Feature 1 - Include :hover Effect
+[ no ] Feature 2 - Change the Cursor
+[ no ] Feature 3 - Make a Background Color Semi-Transparent
+[ done ] Feature 4 - Include at Flip Card
+[ done ] Feature 5 - Include at least two Internal links
+-->
+
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Project: CD Shelf: madonna</title>
+  <meta charset="utf-8">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Geo:ital@0;1&family=Iceland&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  
+  <style>
+
+  body {
+    color:rgb(252, 2, 60);
+    font-family: "Iceland", sans-serif;
+  }
+
+  #main_header {
+    display: flex;
+    background-color: #f1f1f1ca; 
+    justify-content: center;
+    margin: 10px;
+    border: 5px outset rgba(252, 2, 60, 0.509);
+    
+    font-weight: 350;
+  }
+
+  #fcs {
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: row;
+    align-content: flex-start;
+    flex-wrap: wrap;
+   }
+
+   .flip-card {
+    background-color: transparent;
+    width: 200px;
+    height: 200px;
+    border: 5px outset #f1f1f1ca;
+    perspective: 1000px;
+    margin: 10px;
+    }
+
+  .flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+    }
+      
+    .flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+    }
+
+
+  .flip-card-front, .flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    }
+
+
+  .flip-card-front {
+    background-color: #bbb;
+    color: black;
+    width: 200px;
+    height: 200px;
+   }
+
+
+  .flip-card-back {
+    background-color: dodgerblue;
+    color: white;
+    transform: rotateY(180deg);
+  }
+
+
+#madonna {
+  margin:auto;
+  width: fit-content;
+}
+
+#lauryn_hill {
+  margin:auto;
+  width: fit-content;
+}
+
+
+
+  </style>
+</head>
+
+<body style="background-color: rgb(248, 186, 191)">
+
+  <div id="main_header"
+    <h1>Madonna - Music</h1>
+    <a href="#cd_log">
+      <h1>View Full CD Log</h1>
+    </a>
+  </div>
+  
+  <div id="fcs">
+  <!--Madonna-->
+  <div class="flip-card">
+  <div class="flip-card-inner">
+    <div class="flip-card-front">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfYS78KZOE2BYPrseaIXOWXhGUm9ehhZZpeGyYNtBSKYNSaa6lSvuoWWAO&s=10" alt="Avatar" style="width:200px;height:200px">
+    </div>
+    <div class="flip-card-back">
+      <a target="_blank" href=""><img src="https://www.theturntablestore.com/cdn/shop/products/10054135-2408982564cae8258f10a64cae8258f10e169101930164cae8258f118.jpg?v=1701838353&width=1946" style="width:200px;height:200px"></a>
+    </div>
+  </div>
+  </div>
+
+
+  </div>
+
+
+
+
+<h2>Descriptions:</h2>
+
+
+<h3 id="madonna_description">Madonna, Music</h3>
+
+  <p><strong>Track List</strong></p>
+  <ol>
+    <li>Music</li>
+    <li>Impresive Instant</li>
+    <li>Runaway Lover</li>
+    <li>I Deserve it</li>
+    <li>Amazing</li>
+    <li>Don't Tell Me</li>
+    <li>What it Feels Like for a Girl</li>
+    <li>Paradise (Not for Me)</li>
+    <li>Gone</li>
+  </ol>
+  <p><em>Favorite songs: Music, What it feels like for a girl</em></p>
+
+  <p><em><a target="_blank" href="https://www.youtube.com/watch?v=A9EvnyhUZrA&list=PLuhCNy84LL2cck_Nrkac-XNN7bvREgkXG">Listen to the full album</a></em></p>
+
+  <p><em><a target="_blank" href="https://pitchfork.com/reviews/albums/madonna-music/">read more about this album</a></em></p>
+
+
+
+</html>
